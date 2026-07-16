@@ -1,0 +1,9 @@
+======= Buổi 8 ========
+* Router: react-router-dom: npm install react-router-dom: web nhieu trang
+======= Buổi 9 ========
+* Router: react-router-dom: npm install react-router-dom: web nhieu trang
+* Form validation
+======= Buổi 10 ========
+* Fetch api
+* useEffect()
+* refactor api
